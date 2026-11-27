@@ -1,0 +1,4 @@
+# Настоящие конфиги содержат api_hash и данные подписи — в git не попадают
+config/*.json
+!config/*.example.json
+codesigning/

@@ -1,0 +1,14 @@
+{
+	"bundle_id": "org.{! openssl rand -hex 8 !}.Gram100",
+	"api_id": "{! свой api_id с https://my.telegram.org/apps !}",
+	"api_hash": "{! свой api_hash с https://my.telegram.org/apps !}",
+	"team_id": "{! Team ID: Связка ключей → сертификат Apple Development → Organizational Unit !}",
+	"is_internal_build": "true",
+	"is_appstore_build": "false",
+	"appstore_id": "0",
+	"app_specific_url_scheme": "tg",
+	"premium_iap_product_id": "",
+	"enable_siri": false,
+	"enable_icloud": false,
+	"sg_config": ""
+}
